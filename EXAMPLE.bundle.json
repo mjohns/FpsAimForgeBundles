@@ -177,8 +177,7 @@
      "numTargets": 500,
      "profiles": [
       {
-       "targetRadius": 2.04999924,
-       "targetRadiusJitter": 1.49011612e-08,
+       "targetRadius": 2.05,
        "speed": 48
       }
      ]
@@ -189,13 +188,12 @@
       "y": -200,
       "z": 0
      },
+     "drawFloorShadows": true,
      "simpleRoom": {
       "height": 400,
       "width": 400
      }
     },
-    "overrides": {},
-    "levelOverrides": {},
     "linearDef": {
      "angle": 0,
      "angleJitter": 11,
