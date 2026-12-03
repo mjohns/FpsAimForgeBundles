@@ -3824,7 +3824,6 @@
     "durationSeconds": 60,
     "shotType": {
      "clickSingle": true,
-     "removeClosestOnMiss": true,
      "accuracyPenalty": "ACCURACY_PENALTY_SQRT"
     },
     "targetDef": {
@@ -3834,7 +3833,7 @@
        "targetRadius": 1.4
       }
      ],
-     "newestTargetIsGhost": true
+     "newTargetDelaySeconds": 0.12
     },
     "room": {
      "cameraPosition": {
@@ -3859,7 +3858,8 @@
       "regions": [
        {
         "info": {
-         "description": "Right"
+         "description": "Right",
+         "weight": 1
         },
         "xOffset": {
          "xPercentValue": 0.4
@@ -3884,7 +3884,8 @@
        },
        {
         "info": {
-         "description": "Left"
+         "description": "Left",
+         "weight": 1
         },
         "xOffset": {
          "xPercentValue": -0.4
@@ -3908,15 +3909,10 @@
         }
        }
       ],
-      "regionsInfo": {
-       "explicitOrder": [
-        0,
-        1
-       ]
+      "minXDistance": {
+       "xPercentValue": 0.2
       },
-      "minDistance": {
-       "value": 20
-      }
+      "minDistanceIgnoreLastRemovedTarget": true
      }
     }
    }
@@ -4058,7 +4054,6 @@
     "durationSeconds": 60,
     "shotType": {
      "clickSingle": true,
-     "removeClosestOnMiss": true,
      "accuracyPenalty": "ACCURACY_PENALTY_SQRT"
     },
     "targetDef": {
@@ -4068,7 +4063,7 @@
        "targetRadius": 1.4
       }
      ],
-     "newestTargetIsGhost": true
+     "newTargetDelaySeconds": 0.12
     },
     "room": {
      "cameraPosition": {
@@ -4093,7 +4088,8 @@
       "regions": [
        {
         "info": {
-         "description": "Top"
+         "description": "Top",
+         "weight": 1
         },
         "xOffset": {
          "value": 0
@@ -4118,7 +4114,8 @@
        },
        {
         "info": {
-         "description": "Bottom"
+         "description": "Bottom",
+         "weight": 1
         },
         "xOffset": {
          "value": 0
@@ -4142,15 +4139,10 @@
         }
        }
       ],
-      "regionsInfo": {
-       "explicitOrder": [
-        0,
-        1
-       ]
+      "minYDistance": {
+       "yPercentValue": 0.2
       },
-      "minDistance": {
-       "value": 20
-      }
+      "minDistanceIgnoreLastRemovedTarget": true
      }
     }
    }
