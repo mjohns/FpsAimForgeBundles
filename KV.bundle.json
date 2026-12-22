@@ -1,12 +1,262 @@
 {
  "scenarios": [
   {
-   "name": "1w2ts reload smallflicks",
+   "name": "1w2ts Pasu Perfected",
    "def": {
     "durationSeconds": 60,
     "shotType": {
      "clickSingle": true,
      "accuracyPenalty": "ACCURACY_PENALTY_SQRT"
+    },
+    "targetDef": {
+     "numTargets": 2,
+     "profiles": [
+      {
+       "targetRadius": 1.25,
+       "speed": 4
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 141,
+      "width": 157
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 78
+    },
+    "wallWanderDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "depth": {
+         "value": 0
+        },
+        "depthJitter": {
+         "value": 0
+        },
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.799999774
+         },
+         "yLength": {
+          "yPercentValue": 0.799999774
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 43
+      }
+     },
+     "profiles": [
+      {
+       "turnTime": 2.2,
+       "turnTimeJitter": 0.6,
+       "turnRate": 300,
+       "turnRateJitter": 80
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "1w2ts Perfected Easier",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "reload": {
+      "maxShots": 3,
+      "numToReloadOnHit": 3,
+      "reloadTime": 0.5
+     },
+     "accuracyPenalty": "ACCURACY_PENALTY_NONE"
+    },
+    "targetDef": {
+     "numTargets": 2,
+     "profiles": [
+      {
+       "targetRadius": 1.5
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 190,
+      "width": 220
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 130
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "info": {
+         "weight": 2
+        },
+        "ellipse": {
+         "xDiameter": {
+          "xPercentValue": 0.6
+         },
+         "yDiameter": {
+          "yPercentValue": 0.32
+         }
+        }
+       },
+       {
+        "info": {
+         "weight": 1
+        },
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.65
+         },
+         "yLength": {
+          "yPercentValue": 0.55
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 20
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "1w2ts Vertical Flicks easy",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "accuracyPenalty": "ACCURACY_PENALTY_SQRT"
+    },
+    "targetDef": {
+     "numTargets": 2,
+     "profiles": [
+      {
+       "targetRadius": 4.45
+      }
+     ],
+     "newTargetDelaySeconds": 0.12
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 140,
+      "width": 200
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 138
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "info": {
+         "description": "Top",
+         "weight": 1
+        },
+        "xOffset": {
+         "value": 0
+        },
+        "yOffset": {
+         "yPercentValue": 0.37
+        },
+        "depth": {
+         "value": 0
+        },
+        "depthJitter": {
+         "value": 0
+        },
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.75
+         },
+         "yLength": {
+          "yPercentValue": 0.11
+         }
+        }
+       },
+       {
+        "info": {
+         "description": "Bottom",
+         "weight": 1
+        },
+        "xOffset": {
+         "value": 0
+        },
+        "yOffset": {
+         "yPercentValue": -0.37
+        },
+        "depth": {
+         "value": 0
+        },
+        "depthJitter": {
+         "value": 0
+        },
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.75
+         },
+         "yLength": {
+          "yPercentValue": 0.11
+         }
+        }
+       }
+      ],
+      "minYDistance": {
+       "yPercentValue": 0.2
+      },
+      "minDistanceIgnoreLastRemovedTarget": true
+     }
+    }
+   }
+  },
+  {
+   "name": "1w2ts reload smallflicks",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "reload": {
+      "maxShots": 3,
+      "numToReloadOnHit": 3,
+      "reloadTime": 0.5
+     },
+     "accuracyPenalty": "ACCURACY_PENALTY_NONE"
     },
     "targetDef": {
      "numTargets": 2,
@@ -23,8 +273,8 @@
       "z": 0
      },
      "simpleRoom": {
-      "height": 130,
-      "width": 150
+      "height": 158,
+      "width": 171
      }
     },
     "levelOverrides": {
@@ -32,7 +282,7 @@
      "levelOffset": 20
     },
     "scoreTargets": {
-     "targetScore": 133
+     "targetScore": 153
     },
     "staticDef": {
      "targetPlacementStrategy": {
@@ -43,10 +293,10 @@
          "weight": 2
         },
         "fixedDistanceFromLastTarget": {
-         "xPercentValue": 0.12
+         "xPercentValue": 0.08
         },
         "fixedDistanceFromLastTargetJitter": {
-         "xPercentValue": 0.04
+         "xPercentValue": 0.03
         },
         "rectangle": {
          "xLength": {
@@ -63,10 +313,10 @@
          "weight": 3
         },
         "fixedDistanceFromLastTarget": {
-         "value": 29
+         "value": 25
         },
         "fixedDistanceFromLastTargetJitter": {
-         "value": 8
+         "value": 7
         },
         "rectangle": {
          "xLength": {
@@ -92,6 +342,402 @@
         }
        }
       ]
+     }
+    }
+   }
+  },
+  {
+   "name": "1w3ts reload Easier",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "reload": {
+      "maxShots": 3,
+      "numToReloadOnHit": 3,
+      "reloadTime": 0.5
+     },
+     "accuracyPenalty": "ACCURACY_PENALTY_NONE"
+    },
+    "targetDef": {
+     "numTargets": 3,
+     "profiles": [
+      {
+       "targetRadius": 2
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 203,
+      "width": 225
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 120
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.9
+         },
+         "yLength": {
+          "yPercentValue": 0.9
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 9
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "1w4t_vbr Rasberry 20% bigger",
+   "def": {
+    "durationSeconds": 40,
+    "shotType": {
+     "clickSingle": true,
+     "accuracyPenalty": "ACCURACY_PENALTY_SQRT"
+    },
+    "targetDef": {
+     "numTargets": 4,
+     "profiles": [
+      {
+       "targetRadius": 1.34,
+       "speed": 4.3,
+       "acceleration": 3
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 197,
+      "width": 225
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 100
+    },
+    "strafeDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.9
+         },
+         "yLength": {
+          "yPercentValue": 0.9
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 20
+      }
+     },
+     "leftRightProfiles": [
+      {
+       "time": 1.5,
+       "timeJitter": 0.3
+      }
+     ],
+     "upDownProfiles": [
+      {
+       "time": 1.3,
+       "timeJitter": 0.2
+      }
+     ],
+     "leftRightInitialDirection": "DIRECTION_RANDOM",
+     "upDownInitialDirection": "DIRECTION_RANDOM"
+    }
+   }
+  },
+  {
+   "name": "1w6ts reload Easier",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "reload": {
+      "maxShots": 3,
+      "numToReloadOnHit": 3,
+      "reloadTime": 0.5
+     },
+     "accuracyPenalty": "ACCURACY_PENALTY_NONE"
+    },
+    "targetDef": {
+     "numTargets": 6,
+     "profiles": [
+      {
+       "targetRadius": 2
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 203,
+      "width": 225
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 135
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.9
+         },
+         "yLength": {
+          "yPercentValue": 0.9
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 9
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "6 Sphere Hipfire Small Easy",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "accuracyPenalty": "ACCURACY_PENALTY_SQRT"
+    },
+    "targetDef": {
+     "numTargets": 6,
+     "profiles": [
+      {
+       "targetRadius": 1.84
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 106,
+      "width": 156
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 150
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.9
+         },
+         "yLength": {
+          "yPercentValue": 0.9
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 6
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "Aimerz+ Week #5 - Static Switching Intermediate",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "trackingKill": true,
+     "healthSeconds": 0.15,
+     "healthRegenRate": 4.7,
+     "removeIfBelowHealthSeconds": 0.04
+    },
+    "targetDef": {
+     "numTargets": 4,
+     "profiles": [
+      {
+       "targetRadius": 3
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 200,
+      "width": 280
+     }
+    },
+    "overrides": {
+     "targetRadiusMultiplier": 1.3
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 145
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "info": {
+         "weight": 2
+        },
+        "depth": {
+         "value": 0
+        },
+        "depthJitter": {
+         "value": 0
+        },
+        "ellipse": {
+         "xDiameter": {
+          "xPercentValue": 0.7
+         },
+         "yDiameter": {
+          "yPercentValue": 0.49
+         }
+        }
+       },
+       {
+        "info": {
+         "weight": 1
+        },
+        "depth": {
+         "value": 0
+        },
+        "depthJitter": {
+         "value": 0
+        },
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.71
+         },
+         "yLength": {
+          "yPercentValue": 0.649999917
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 20
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "Aimerz+ ww2t Easy S1",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "reload": {
+      "maxShots": 3,
+      "numToReloadOnHit": 3,
+      "reloadTime": 0.5
+     },
+     "accuracyPenalty": "ACCURACY_PENALTY_NONE"
+    },
+    "targetDef": {
+     "numTargets": 2,
+     "profiles": [
+      {
+       "targetRadius": 3.6
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "cylinderRoom": {
+      "height": 158,
+      "radius": 200,
+      "width": 390,
+      "sideAngleDegrees": 14
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 127
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.85
+         },
+         "yLength": {
+          "yPercentValue": 0.85
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 31
+      }
      }
     }
    }
@@ -517,6 +1163,60 @@
      ],
      "leftRightInitialDirection": "DIRECTION_RANDOM",
      "forwardBackInitialDirection": "DIRECTION_RANDOM"
+    }
+   }
+  },
+  {
+   "name": "Pokeball 1w4ts 30% Easier",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "poke": true
+    },
+    "targetDef": {
+     "numTargets": 4,
+     "profiles": [
+      {
+       "targetRadius": 1.34
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 197,
+      "width": 225
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 100
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.9
+         },
+         "yLength": {
+          "yPercentValue": 0.9
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 20
+      }
+     }
     }
    }
   },
@@ -1101,6 +1801,66 @@
      "leftRightInitialDirection": "DIRECTION_RANDOM",
      "upDownInitialDirection": "DIRECTION_RANDOM",
      "forwardBackInitialDirection": "DIRECTION_RANDOM"
+    }
+   }
+  },
+  {
+   "name": "cA 6ts wideflicks",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "reload": {
+      "maxShots": 3,
+      "numToReloadOnHit": 3,
+      "reloadTime": 0.5
+     },
+     "accuracyPenalty": "ACCURACY_PENALTY_NONE"
+    },
+    "targetDef": {
+     "numTargets": 6,
+     "profiles": [
+      {
+       "targetRadius": 2.5,
+       "targetRadiusJitter": 0.6
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "barrelRoom": {
+      "radius": 94
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 145
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "circle": {
+         "diameter": {
+          "yPercentValue": 0.9
+         },
+         "innerDiameter": {
+          "xPercentValue": 0.34
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 6
+      }
+     }
     }
    }
   },
@@ -2019,6 +2779,67 @@
    }
   },
   {
+   "name": "devTS Static Click Angelic Easy",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "accuracyPenalty": "ACCURACY_PENALTY_SQRT"
+    },
+    "targetDef": {
+     "numTargets": 4,
+     "profiles": [
+      {
+       "targetRadius": 1.54
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -347,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 89,
+      "width": 126
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 128
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "depth": {
+         "depthPercentValue": 0.4
+        },
+        "depthJitter": {
+         "depthPercentValue": 0.38
+        },
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.77
+         },
+         "yLength": {
+          "yPercentValue": 0.77
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 6
+      }
+     }
+    }
+   }
+  },
+  {
    "name": "psalmTs Viscose Click",
    "def": {
     "durationSeconds": 60,
@@ -2244,6 +3065,66 @@
      "upDownInitialDirection": "DIRECTION_RANDOM"
     }
    }
+  },
+  {
+   "name": "ww3t Voltaic Larger",
+   "def": {
+    "durationSeconds": 60,
+    "shotType": {
+     "clickSingle": true,
+     "reload": {
+      "maxShots": 3,
+      "numToReloadOnHit": 3,
+      "reloadTime": 0.7
+     },
+     "accuracyPenalty": "ACCURACY_PENALTY_NONE"
+    },
+    "targetDef": {
+     "numTargets": 3,
+     "profiles": [
+      {
+       "targetRadius": 3.7
+      }
+     ]
+    },
+    "room": {
+     "cameraPosition": {
+      "x": 0,
+      "y": -200,
+      "z": 0
+     },
+     "simpleRoom": {
+      "height": 140,
+      "width": 300
+     }
+    },
+    "levelOverrides": {
+     "targetRadiusMultiplier": 0.96,
+     "levelOffset": 20
+    },
+    "scoreTargets": {
+     "targetScore": 140
+    },
+    "staticDef": {
+     "targetPlacementStrategy": {
+      "regions": [
+       {
+        "rectangle": {
+         "xLength": {
+          "xPercentValue": 0.869999766
+         },
+         "yLength": {
+          "yPercentValue": 0.869999766
+         }
+        }
+       }
+      ],
+      "minDistance": {
+       "value": 39
+      }
+     }
+    }
+   }
   }
  ],
  "playlists": [
@@ -2359,6 +3240,195 @@
      },
      {
       "scenario": "VDIM VT Ground Intermediate S5 Bot 3 L14",
+      "numPlays": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Lemon Static Benchmark S2 - Entry",
+   "def": {
+    "items": [
+     {
+      "scenario": "KV Pokeball 1w4ts 30% Easier L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w4t_vbr Rasberry 20% bigger L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV Aimerz+ Week #5 - Static Switching Intermediate L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 6 Sphere Hipfire Small Easy L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV devTS Static Click Angelic Easy L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Pasu Perfected L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV ww3t Voltaic Larger L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV cA 6ts wideflicks L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV Aimerz+ ww2t Easy S1 L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Perfected Easier L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts reload smallflicks L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Vertical Flicks easy L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w3ts reload Easier L12",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w6ts reload Easier L12",
+      "numPlays": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Lemon Static Benchmark S2 - Intermediate",
+   "def": {
+    "items": [
+     {
+      "scenario": "KV Pokeball 1w4ts 30% Easier",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w4t_vbr Rasberry 20% bigger",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV Aimerz+ Week #5 - Static Switching Intermediate",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 6 Sphere Hipfire Small Easy",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV devTS Static Click Angelic Easy",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Pasu Perfected",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV ww3t Voltaic Larger",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV cA 6ts wideflicks",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV Aimerz+ ww2t Easy S1",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Perfected Easier",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts reload smallflicks",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Vertical Flicks easy",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w3ts reload Easier",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w6ts reload Easier",
+      "numPlays": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Lemon Static Benchmark S2 - Novice",
+   "def": {
+    "items": [
+     {
+      "scenario": "KV Pokeball 1w4ts 30% Easier L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w4t_vbr Rasberry 20% bigger L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV Aimerz+ Week #5 - Static Switching Intermediate L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 6 Sphere Hipfire Small Easy L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV devTS Static Click Angelic Easy L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Pasu Perfected L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV ww3t Voltaic Larger L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV cA 6ts wideflicks L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV Aimerz+ ww2t Easy S1 L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Perfected Easier L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts reload smallflicks L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w2ts Vertical Flicks easy L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w3ts reload Easier L16",
+      "numPlays": 1
+     },
+     {
+      "scenario": "KV 1w6ts reload Easier L16",
       "numPlays": 1
      }
     ]
@@ -2644,6 +3714,25 @@
        "KV Plaza Smooth 2 Levels",
        "KV Close Fast Strafes Invincible Precise Levels",
        "VDIM VT Ground Intermediate S5 Bot 3 Levels"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Lemon Static Benchmark S2",
+   "def": {
+    "sections": [
+     {
+      "text": "",
+      "playlists": [
+       "KV Lemon Static Benchmark S2 - Entry",
+       "KV Lemon Static Benchmark S2 - Entry L3",
+       "KV Lemon Static Benchmark S2 - Novice",
+       "KV Lemon Static Benchmark S2 - Novice L3",
+       "KV Lemon Static Benchmark S2 - Intermediate",
+       "KV Lemon Static Benchmark S2 - Intermediate L2",
+       "KV Lemon Static Benchmark S2 - Intermediate L4"
       ]
      }
     ]
